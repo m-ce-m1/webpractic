@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Монекс — Продажа поддонов б/у в Москве</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Верхняя панель -->
+<header class="header__top">
+    <div class="container header__top-inner">
+        <div class="logo">
+            <div class="logo__squares">
+                <span class="square square--white"></span>
+                <span class="square square--yellow"></span>
+                <span class="square square--yellow"></span>
+                <span class="square square--white"></span>
+            </div>
+            МОНЕКС
+        </div>
+        <div class="header__info">
+            <div class="info-item">
+                <span class="info-item__icon">🏢</span>
+                ООО СТРОЙБРИГ ИНН: 7720484439
+            </div>
+            <div class="info-item">
+                <span class="info-item__icon">⏰</span>
+                Пн-Вс с 9:00 до 20:00
+            </div>
+            <div class="info-item">
+                <span class="info-item__icon">✉️</span>
+                info@a-pallet.ru
+            </div>
+        </div>
+        <a href="tel:+74951557397" class="header__phone">+7 495 155 73 97</a>
+    </div>
+</header>
+
+<!-- Меню -->
+<nav class="header__bottom">
+    <div class="container header__bottom-inner">
+        <ul class="nav">
+            <li><a href="#o_nas" class="nav__link">О НАС</a></li>
+            <li class="nav__separator">|</li>
+            <li><a href="#product" class="nav__link">ПРОДУКЦИЯ</a></li>
+            <li class="nav__separator">|</li>
+            <li><a href="#perfomans" class="nav__link">ПРЕИМУЩЕСТВА</a></li>
+            <li class="nav__separator">|</li>
+            <li><a href="#contacts" class="nav__link">КОНТАКТЫ</a></li>
+        </ul>
+        <button class="btn btn--phone">Обратный звонок</button>
+    </div>
+</nav>
+
+<!-- Слайдер Hero -->
+<section class="hero">
+    <!-- Слайд 1 -->
+    <div class="hero__slide hero__slide--active" style="background-image: url('img/start1.png');">
+        <div class="container hero__container">
+            <div class="hero__content">
+                <h1 class="hero__title">ПРОДАЖА ПОДДОНОВ Б/У В МОСКВЕ</h1>
+                <p class="hero__subtitle">Доставка осуществляется круглосуточно, в любое удобное время</p>
+                <button class="btn btn--main">Подробнее</button>
+            </div>
+        </div>
+    </div>
+    <!-- Слайд 2 -->
+    <div class="hero__slide" style="background-image: url('img/start2.jpg');">
+        <div class="container hero__container">
+            <div class="hero__content">
+                <h1 class="hero__title">ПОКУПКА ДЕРЕВЯННЫХ ПОДДОНОВ Б/У</h1>
+                <p class="hero__subtitle">Принимаем ломаные и целые европоддоны по высоким ценам с самовывозом</p>
+                <button class="btn btn--main">Оценить стоимость</button>
+            </div>
+        </div>
+    </div>
+    <!-- Слайд 3 -->
+    <div class="hero__slide" style="background-image: url('img/start3.jpg');">
+        <div class="container hero__container">
+            <div class="hero__content">
+                <h1 class="hero__title">РЕМОНТ И РЕСТАВРАЦИЯ ТАРЫ</h1>
+                <p class="hero__subtitle">Собственное производство и строгий контроль качества согласно ГОСТу</p>
+                <button class="btn btn--main">Наше производство</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Стрелки -->
+    <button class="slider-arrow slider-arrow--left">‹</button>
+    <button class="slider-arrow slider-arrow--right">›</button>
+
+    <!-- Индикаторы -->
+    <div class="slider-dots">
+        <span class="dot dot--active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+    </div>
+</section>
+
+<!-- Каталог продукции -->
+<section class="catalog" id="product">
+    <div class="container">
+        <h2 class="catalog__title">ДЕРЕВЯННЫЕ ПОДДОНЫ Б/У</h2>
+        <div class="catalog__grid">
+
+            <!-- Карточка 1 -->
+            <div class="product-card">
+                <div class="product-card__img-wrapper">
+                    <img src="img/padon1.png" alt="Облегченный поддон 1200x800">
+                </div>
+                <div class="product-card__content">
+                    <h3 class="product-card__name">ОБЛЕГЧЕННЫЙ ПОДДОН 1200х800</h3>
+                    <ul class="product-card__features">
+                        <li>Размер: 1200х800 мм тонкий</li>
+                        <li>Грузоподъемность: 600-800 кг</li>
+                        <li>Толщина доски: 15-17мм</li>
+                    </ul>
+                    <button class="btn btn--order">Заказать</button>
+                </div>
+            </div>
+
+            <!-- Карточка 2 -->
+            <div class="product-card">
+                <div class="product-card__img-wrapper">
+                    <img src="img/padon2.png" alt="Типовой 1-й сорт 1200x800">
+                </div>
+                <div class="product-card__content">
+                    <h3 class="product-card__name">ТИПОВОЙ 1-Й СОРТ 1200х800</h3>
+                    <ul class="product-card__features">
+                        <li>Размер: 1200х800 мм</li>
+                        <li>Грузоподъемность: 1500 кг</li>
+                        <li>Толщина доски: 22мм</li>
+                    </ul>
+                    <button class="btn btn--order">Заказать</button>
+                </div>
+            </div>
+
+            <!-- Карточка 3 -->
+            <div class="product-card">
+                <div class="product-card__img-wrapper">
+                    <img src="img/padon3.png" alt="Типовой 2-й сорт 1200x800">
+                </div>
+                <div class="product-card__content">
+                    <h3 class="product-card__name">ТИПОВОЙ 2-Й СОРТ 1200х800</h3>
+                    <ul class="product-card__features">
+                        <li>Размер: 1200х800 мм</li>
+                        <li>Грузоподъемность: 1500 кг</li>
+                        <li>Толщина доски: 22мм</li>
+                    </ul>
+                    <button class="btn btn--order">Заказать</button>
+                </div>
+            </div>
+
+            <!-- Карточка 4 -->
+            <div class="product-card">
+                <div class="product-card__img-wrapper">
+                    <img src="img/padon4.png" alt="Европоддон 1-й сорт 1200x800">
+                </div>
+                <div class="product-card__content">
+                    <h3 class="product-card__name">ЕВРОПОДДОН 1-Й СОРТ 1200х800</h3>
+                    <ul class="product-card__features">
+                        <li>Размер: 1200х800 мм</li>
+                        <li>Грузоподъемность: 2500 кг</li>
+                        <li>Толщина доски: 22-25 мм</li>
+                    </ul>
+                    <button class="btn btn--order">Заказать</button>
+                </div>
+            </div>
+
+            <!-- Карточка 5 -->
+            <div class="product-card">
+                <div class="product-card__img-wrapper">
+                    <img src="img/padon5.png" alt="Европоддон 2-й сорт 1200x800">
+                </div>
+                <div class="product-card__content">
+                    <h3 class="product-card__name">ЕВРОПОДДОН 2-Й СОРТ 1200х800</h3>
+                    <ul class="product-card__features">
+                        <li>Размер: 1200х800 мм</li>
+                        <li>Грузоподъемность: 2500 кг</li>
+                        <li>Толщина доски: 22-25 мм</li>
+                    </ul>
+                    <button class="btn btn--order">Заказать</button>
+                </div>
+            </div>
+
+            <!-- Карточка 6 -->
+            <div class="product-card">
+                <div class="product-card__img-wrapper">
+                    <img src="img/padon6.png" alt="Площадка 1200x1000">
+                </div>
+                <div class="product-card__content">
+                    <h3 class="product-card__name">ПЛОЩАДКА 1200х1000</h3>
+                    <ul class="product-card__features">
+                        <li>Размер: 1200x1000 мм</li>
+                        <li>Грузоподъемность: 1500-2000 кг</li>
+                    </ul>
+                    <button class="btn btn--order">Заказать</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- О нас / Статистика -->
+<section class="about-stats" id="o_nas">
+    <div class="container">
+        <h2 class="about-stats__title">О НАС</h2>
+        <div class="stats-grid">
+            <div class="stats-card">
+                <div class="stats-card__number">Мы №1</div>
+                <div class="stats-card__value">на московском рынке</div>
+                <div class="stats-card__desc">Лидер продаж деревянных поддонов</div>
+            </div>
+            <div class="stats-card">
+                <div class="stats-card__number">У нас</div>
+                <div class="stats-card__value">11 площадок по МО</div>
+                <div class="stats-card__desc">Широкая сеть складов</div>
+            </div>
+            <div class="stats-card">
+                <div class="stats-card__number">Доставка</div>
+                <div class="stats-card__value">24 часа в сутки</div>
+                <div class="stats-card__desc">Без выходных и праздников</div>
+            </div>
+            <div class="stats-card">
+                <div class="stats-card__number">В шаге</div>
+                <div class="stats-card__value">15+ собственных грузовиков</div>
+                <div class="stats-card__desc">Быстрая доставка по Москве и области</div>
+            </div>
+            <div class="stats-card">
+                <div class="stats-card__number">Привезем</div>
+                <div class="stats-card__value">350 000+</div>
+                <div class="stats-card__desc">новых и б/у поддонов ежегодно</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Преимущества -->
+<section class="benefits" id="perfomans">
+    <div class="container">
+        <h2 class="benefits__title">ПОЧЕМУ С НАМИ ВЫГОДНО</h2>
+        <div class="benefits__grid">
+
+            <div class="benefit-card">
+                <div class="benefit-card__number">01</div>
+                <h3 class="benefit-card__title">НАЛИЧИЕ ТОВАРА</h3>
+                <p class="benefit-card__text">Популярные поддоны есть всегда! Мы подберем необходимый паллет.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-card__number">02</div>
+                <h3 class="benefit-card__title">СТАБИЛЬНОСТЬ</h3>
+                <p class="benefit-card__text">Наша надежность подтверждена рекомендациями ведущих компаний.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-card__number">03</div>
+                <h3 class="benefit-card__title">ПРОФЕССИОНАЛИЗМ</h3>
+                <p class="benefit-card__text">Анализируем потребности и усовершенствуем услуги.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-card__number">04</div>
+                <h3 class="benefit-card__title">КАЧЕСТВО</h3>
+                <p class="benefit-card__text">У нас многоэтапный контроль качества продукции.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-card__number">05</div>
+                <h3 class="benefit-card__title">ЭКОНОМИЧНОСТЬ</h3>
+                <p class="benefit-card__text">Знаем секреты экономии в области паллетной логистики. Сократите Ваши затраты!</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-card__number">06</div>
+                <h3 class="benefit-card__title">КРУГЛОСУТОЧНАЯ ДОСТАВКА</h3>
+                <p class="benefit-card__text">Быстрая и аккуратная доставка собственным транспортом 24/7.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-card__number">07</div>
+                <h3 class="benefit-card__title">ОТСРОЧКА ПЛАТЕЖА</h3>
+                <p class="benefit-card__text">Мы готовы пойти навстречу нашим заказчикам.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-card__number">08</div>
+                <h3 class="benefit-card__title">ОПЕРАТИВНОСТЬ</h3>
+                <p class="benefit-card__text">Оперативный подход и грамотно выстроенная логистика.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Обратная связь -->
+<section class="feedback" id="contacts">
+    <div class="container">
+        <h2 class="feedback__title">У ВАС ОСТАЛИСЬ ВОПРОСЫ?</h2>
+        <div class="feedback__inner">
+
+            <!-- Левая колонка - оператор -->
+            <div class="feedback__manager">
+                <div class="manager-photo">
+                    <img src="img/operator.png" alt="Оператор службы поддержки">
+                </div>
+                <div class="manager-bubble">
+                    Мы с удовольствием ответим на все вопросы и проконсультируем по товарным позициям.
+                </div>
+            </div>
+
+            <!-- Правая колонка - форма -->
+            <div class="feedback__form-wrapper">
+                <h3 class="form-title">Отправить заявку</h3>
+                <form class="feedback-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Ваше имя" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Телефон" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea rows="4" placeholder="Сообщение"></textarea>
+                    </div>
+                    <label class="form-checkbox">
+                        <input type="checkbox" required>
+                        <span class="checkbox-text">Даю согласие на обработку персональных данных</span>
+                    </label>
+                    <button type="submit" class="btn btn--submit">Отправить</button>
+                    <div class="form-secure">
+                        <span>🔒</span>
+                        <span>Ваши данные защищены</span>
+                    </div>
+                </form>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Подвал -->
+<footer class="footer">
+    <div class="container footer__inner">
+
+        <!-- Колонка 1 -->
+        <div class="footer__col">
+            <div class="logo">
+                <div class="logo__squares">
+                    <span class="square square--white"></span>
+                    <span class="square square--yellow"></span>
+                    <span class="square square--yellow"></span>
+                    <span class="square square--white"></span>
+                </div>
+                МОНЕКС
+            </div>
+            <p class="footer__copyright">© Все права защищены.</p>
+        </div>
+
+        <!-- Колонка 2 -->
+        <div class="footer__col">
+            <nav class="footer__nav">
+                <a href="#" class="footer__link">О нас</a>
+                <a href="#" class="footer__link">Продукция</a>
+                <a href="#" class="footer__link">Преимущества</a>
+                <a href="#" class="footer__link">Контакты</a>
+            </nav>
+        </div>
+
+        <!-- Колонка 3 -->
+        <div class="footer__col">
+            <div class="footer__info">
+                <div class="footer__info-item">
+                    <span class="footer__icon">🏢</span>
+                    <div>
+                        ООО СТРОЙБРИГ<br>
+                        ИНН: 7720484439<br>
+                        ОГРН: 1197746616649
+                    </div>
+                </div>
+                <div class="footer__info-item">
+                    <span class="footer__icon">️</span>
+                    info@a-pallet.ru
+                </div>
+                <div class="footer__info-item">
+                    <span class="footer__icon">⏰</span>
+                    Пн-Вс с 9:00 до 20:00<br>
+                    Заказы принимаются круглосуточно
+                </div>
+            </div>
+        </div>
+
+        <!-- Колонка 4 -->
+        <div class="footer__col footer__col--right">
+            <button class="btn btn--footer-phone">Обратный звонок</button>
+            <a href="tel:+74951557397" class="footer__phone">+7 495 155 73 97</a>
+        </div>
+
+    </div>
+
+    <div class="container footer__bottom">
+        <a href="#" class="footer__policy">Политика конфиденциальности</a>
+    </div>
+</footer>
+
+</body>
+</html>
